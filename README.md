@@ -7,8 +7,8 @@
 
 **Backend Software Engineer** · Egypt · Open to remote backend roles
 
-<a href="https://ibrahimhafez.pages.dev/"><img alt="Explore my portfolio" src="https://img.shields.io/badge/Portfolio-126B65?style=for-the-badge&logoColor=white"></a>
-<a href="https://ibrahimhafez.pages.dev/assets/Ibrahim-Hafez-CV.pdf"><img alt="Download my CV" src="https://img.shields.io/badge/Download%20CV-37476C?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
+<a href="https://ibrahimhafez1.github.io/"><img alt="Explore my portfolio" src="https://img.shields.io/badge/Portfolio-126B65?style=for-the-badge&logoColor=white"></a>
+<a href="https://ibrahimhafez1.github.io/assets/Ibrahim-Hafez-CV.pdf"><img alt="Download my CV" src="https://img.shields.io/badge/Download%20CV-37476C?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
 <a href="https://linkedin.com/in/ibrahim-hafez-923307254"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white"></a>
 <a href="mailto:ibrahimhafez24@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-98483A?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://wa.me/201011094565"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-17684D?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
@@ -33,24 +33,24 @@ Static analysis for JavaScript and TypeScript. I maintain a CLI that catches iss
 
 ## Selected work
 
-### <img src="./assets/profile/autodrop.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://ibrahimhafez.pages.dev/case-studies/auto-drop-sign-in/">Auto Drop · ~6s → under 1s sign-in</a>
+### <img src="./assets/profile/autodrop.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://ibrahimhafez1.github.io/case-studies/auto-drop-sign-in/">Auto Drop · ~6s → under 1s sign-in</a>
 
 I traced the delay to bcrypt verification and migrated stored hashes on successful sign-in. Returning users kept their passwords and subsequent sign-ins were faster.
 
-### <img src="./assets/profile/intelladent.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://ibrahimhafez.pages.dev/#intelladent">Intelladent · Multi-tenant clinic software</a>
+### <img src="./assets/profile/intelladent.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://ibrahimhafez1.github.io/#intelladent">Intelladent · Multi-tenant clinic software</a>
 
 I built role-based clinic access, queued reminders and treatment follow-ups, and a waitlist that can fill newly available appointments. [Case study: clinic permissions](./case-studies/intelladent-clinic-access.md)
 
-### <img src="./assets/profile/masrmart.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://ibrahimhafez.pages.dev/#masrmart">MasrMart · Seller payouts</a>
+### <img src="./assets/profile/masrmart.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://ibrahimhafez1.github.io/#masrmart">MasrMart · Seller payouts</a>
 
 Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL advisory locks coordinate concurrent ledger updates. [Case study: checkout prices and payouts](./case-studies/masrmart-prices-and-payouts.md)
 
 <details>
 <summary>More backend projects</summary>
 
-- <img src="./assets/profile/simbel.svg" width="18" height="18" align="absmiddle" alt=""> **Simbel AI** — Used a unique index to prevent duplicate campaign starts and BullMQ workers to resume interrupted campaigns. [Engineering notes](https://ibrahimhafez.pages.dev/#simbel)
-- <img src="./assets/profile/pupilera.svg" width="18" height="18" align="absmiddle" alt=""> **Pupilera Admissions** — Indexed normalized Arabic and English school names for typo-tolerant search in PostgreSQL. [Engineering notes](https://ibrahimhafez.pages.dev/#pupilera)
-- <img src="./assets/profile/cooking-school.svg" width="18" height="18" align="absmiddle" alt=""> **The Cooking School** — Used a row lock to prevent two concurrent checkouts from booking the same remaining place. [Engineering notes](https://ibrahimhafez.pages.dev/#cooking)
+- <img src="./assets/profile/simbel.svg" width="18" height="18" align="absmiddle" alt=""> **Simbel AI** — Used a unique index to prevent duplicate campaign starts and BullMQ workers to resume interrupted campaigns. [Engineering notes](https://ibrahimhafez1.github.io/#simbel)
+- <img src="./assets/profile/pupilera.svg" width="18" height="18" align="absmiddle" alt=""> **Pupilera Admissions** — Indexed normalized Arabic and English school names for typo-tolerant search in PostgreSQL. [Engineering notes](https://ibrahimhafez1.github.io/#pupilera)
+- <img src="./assets/profile/cooking-school.svg" width="18" height="18" align="absmiddle" alt=""> **The Cooking School** — Used a row lock to prevent two concurrent checkouts from booking the same remaining place. [Engineering notes](https://ibrahimhafez1.github.io/#cooking)
 - <img src="./assets/profile/taqdum-pos.svg" width="18" height="18" align="absmiddle" alt=""> **Taqdum POS** — Built inventory, VAT, refunds, and receipt workflows for a multi-tenant point-of-sale backend.
 - <img src="./assets/profile/endahqr.svg" width="18" height="18" align="absmiddle" alt=""> **EndahQR** — Built a QR-to-WhatsApp vehicle messaging backend with verified webhooks, duplicate-event handling, and durable queues.
 - <img src="./assets/profile/nugttah.svg" width="18" height="18" align="absmiddle" alt=""> **Nugttah** — Designed MongoDB schemas and modernized legacy Node.js APIs for a Saudi platform. [Product](https://nugttah.com)

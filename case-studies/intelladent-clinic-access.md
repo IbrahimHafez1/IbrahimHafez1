@@ -19,4 +19,4 @@ The useful test is to change one variable at a time: keep the clinic fixed and v
 
 This is an illustrative walkthrough with fictional clinics, not a production audit. No patient records are shown.
 
-[Product features and patient portal](https://intelladent.com/en/features) · [Portfolio overview](https://ibrahimhafez.pages.dev/#intelladent)
+[Product features and patient portal](https://intelladent.com/en/features) · [Portfolio overview](https://ibrahimhafez1.github.io/#intelladent)

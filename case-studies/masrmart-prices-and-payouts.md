@@ -18,4 +18,4 @@ A lock scoped to the store lets unrelated stores proceed independently. It is al
 
 The amounts and requests above are fictional. They illustrate the design without using real buyer or seller records.
 
-[Portfolio overview](https://ibrahimhafez.pages.dev/#masrmart) · [MasrMart storefront platform](https://masrmart.com/)
+[Portfolio overview](https://ibrahimhafez1.github.io/#masrmart) · [MasrMart storefront platform](https://masrmart.com/)
