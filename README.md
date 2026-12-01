@@ -86,8 +86,26 @@ I’ve contributed 15 merged fixes across five repositories. Three examples show
 
 ## Tools I work with
 
-**Backend** · TypeScript, Node.js, NestJS, Express
+**Backend**
 
-**Data and queues** · PostgreSQL, MariaDB, MongoDB, TypeORM, Prisma, Redis, BullMQ
+![TypeScript](https://img.shields.io/badge/TypeScript-=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-=flat-square&logo=express&logoColor=white)
 
-**Delivery and testing** · Docker, GitHub Actions, Jest, Playwright
+**Data and queues**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-=flat-square&logo=mariadb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-=flat-square&logo=mongodb&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-=flat-square&logo=typeorm&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-=flat-square&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-=flat-square&logo=redis&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-=flat-square)
+
+**Delivery and testing**
+
+![Docker](https://img.shields.io/badge/Docker-=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-=flat-square&logo=githubactions&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-=flat-square&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-=flat-square&logo=playwright&logoColor=white)
