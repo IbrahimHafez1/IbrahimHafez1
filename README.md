@@ -1,9 +1,28 @@
+<div align="center">
+
 # Ibrahim Hafez
+
 **Backend Software Engineer** · Egypt · Open to remote backend roles
+
+<a href="https://ibrahimhafez.pages.dev/"><img alt="Explore my portfolio" src="https://img.shields.io/badge/Portfolio-126B65?style=for-the-badge&logoColor=white"></a>
+<a href="https://ibrahimhafez.pages.dev/assets/Ibrahim-Hafez-CV.pdf"><img alt="Download my CV" src="https://img.shields.io/badge/Download%20CV-37476C?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
+<a href="https://linkedin.com/in/ibrahim-hafez-923307254"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white"></a>
+<a href="mailto:ibrahimhafez24@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-98483A?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://wa.me/201011094565"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-17684D?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+
+</div>
+
+---
+
+## About
 
 I build backends in TypeScript, NestJS, and PostgreSQL. At Taqdum I owned four client backends. I’m also a licensed dentist, and the appointment and follow-up workflows in my own clinic shaped how I built Intelladent.
 
-[Explore my portfolio](https://ibrahimhafez.pages.dev/) · [Download my CV](https://ibrahimhafez.pages.dev/assets/Ibrahim-Hafez-CV.pdf) · [LinkedIn](https://linkedin.com/in/ibrahim-hafez-923307254) · [Email](mailto:ibrahimhafez24@gmail.com) · [WhatsApp](https://wa.me/201011094565)
+## Open-source project
+
+**[Loadwise](https://github.com/IbrahimHafez1/loadwise)** · Static analysis for JavaScript and TypeScript
+
+I maintain a CLI that catches issues such as N+1 queries and dropped promises in application code. [Try it from npm](https://www.npmjs.com/package/loadwise) or [read the Playwright case study](https://dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e).
 
 ## Selected work
 
