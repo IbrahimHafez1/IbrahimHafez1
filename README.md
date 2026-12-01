@@ -92,6 +92,17 @@ I’ve contributed 15 merged fixes across five repositories. Three examples show
 ![Node.js](https://img.shields.io/badge/Node.js-316C37?style=flat-square&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-B21A42?style=flat-square&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-41444B?style=flat-square&logo=express&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-765D00?style=flat-square&logo=javascript&logoColor=white)
+![hapi](https://img.shields.io/badge/hapi-90512C?style=flat-square)
+
+**Web and APIs**
+
+![React](https://img.shields.io/badge/React-126580?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-202020?style=flat-square&logo=nextdotjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-A12677?style=flat-square&logo=graphql&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-496826?style=flat-square&logo=openapiinitiative&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-315782?style=flat-square&logo=zod&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-41444B?style=flat-square&logo=socketdotio&logoColor=white)
 
 **Data and queues**
 
@@ -102,6 +113,9 @@ I’ve contributed 15 merged fixes across five repositories. Three examples show
 ![Prisma](https://img.shields.io/badge/Prisma-394E71?style=flat-square&logo=prisma&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-A93125?style=flat-square&logo=redis&logoColor=white)
 ![BullMQ](https://img.shields.io/badge/BullMQ-743C65?style=flat-square)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-526D26?style=flat-square&logo=drizzle&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-355D75?style=flat-square)
 
 **Delivery and testing**
 
@@ -109,3 +123,5 @@ I’ve contributed 15 merged fixes across five repositories. Three examples show
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-32598C?style=flat-square&logo=githubactions&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-90405E?style=flat-square&logo=jest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2A7254?style=flat-square&logo=playwright&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-AD3E28?style=flat-square&logo=prometheus&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-463A58?style=flat-square&logo=sentry&logoColor=white)
