@@ -25,9 +25,9 @@ I build **TypeScript backends for multi-tenant SaaS**, with a focus on data inte
 
 Static analysis for JavaScript and TypeScript. I maintain a CLI that catches issues like N+1 queries and dropped promises in application code.
 
-![Loadwise 0.7.0 terminal output: five sibling database calls with the same operation signature, flagged as one finding](./assets/profile/loadwise-trace-demo.png)
+![Loadwise finds repeated array lookups, previews a Set-based fix, applies it, and rescans the project](https://raw.githubusercontent.com/IbrahimHafez1/loadwise/main/docs/assets/cli-workflow.gif)
 
-*Loadwise 0.7.0 scanned its bundled sample trace and flagged five repeated database calls as one finding.*
+*Loadwise in action: find an issue, preview the fix, apply it, and rescan.*
 
 [Repository](https://github.com/IbrahimHafez1/loadwise) · [npm package](https://www.npmjs.com/package/loadwise) · [Playwright case study](https://dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e)
 
