@@ -21,7 +21,7 @@ I build backends in **TypeScript, NestJS, and PostgreSQL**. At Taqdum I owned fo
 
 ## Featured open source
 
-### <img src="./assets/profile/loadwise.png" width="25" height="25" alt=""> <a href="https://github.com/IbrahimHafez1/loadwise">Loadwise</a>
+### <img src="./assets/profile/loadwise.png" width="25" height="25" align="middle" alt=""> <a href="https://github.com/IbrahimHafez1/loadwise">Loadwise</a>
 
 Static analysis for JavaScript and TypeScript. I maintain a CLI that catches issues like N+1 queries and dropped promises in application code.
 
@@ -29,15 +29,15 @@ Static analysis for JavaScript and TypeScript. I maintain a CLI that catches iss
 
 ## Selected work
 
-### <img src="./assets/profile/autodrop.png" width="25" height="25" alt=""> <a href="https://ibrahimhafez.pages.dev/case-studies/auto-drop-sign-in/">Auto Drop · ~6s → under 1s sign-in</a>
+### <img src="./assets/profile/autodrop.png" width="25" height="25" align="middle" alt=""> <a href="https://ibrahimhafez.pages.dev/case-studies/auto-drop-sign-in/">Auto Drop · ~6s → under 1s sign-in</a>
 
 I traced the delay to bcrypt verification and migrated stored hashes on successful sign-in. Returning users kept their passwords and subsequent sign-ins were faster.
 
-### <img src="./assets/profile/intelladent.png" width="25" height="25" alt=""> <a href="https://ibrahimhafez.pages.dev/#intelladent">Intelladent · Multi-tenant clinic software</a>
+### <img src="./assets/profile/intelladent.png" width="25" height="25" align="middle" alt=""> <a href="https://ibrahimhafez.pages.dev/#intelladent">Intelladent · Multi-tenant clinic software</a>
 
 I built role-based clinic access, queued reminders and treatment follow-ups, and a waitlist that can fill newly available appointments.
 
-### <img src="./assets/profile/masrmart.png" width="25" height="25" alt=""> <a href="https://ibrahimhafez.pages.dev/#masrmart">MasrMart · Seller payouts</a>
+### <img src="./assets/profile/masrmart.png" width="25" height="25" align="middle" alt=""> <a href="https://ibrahimhafez.pages.dev/#masrmart">MasrMart · Seller payouts</a>
 
 Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL advisory locks coordinate concurrent ledger updates.
 
