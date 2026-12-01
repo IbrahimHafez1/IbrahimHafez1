@@ -1,4 +1,7 @@
+<!-- Profile media lives in this repository. The header animation plays once. A static alternate is available as banner.png. -->
 <div align="center">
+
+<img src="./assets/profile/banner-motion.gif" width="760" alt="Decorative diagram of a backend request flowing through a database to a response">
 
 # Ibrahim Hafez
 
@@ -14,29 +17,29 @@
 
 ---
 
-## About
+I build backends in **TypeScript, NestJS, and PostgreSQL**. At Taqdum I owned four client backends. I’m also a licensed dentist, and the appointment and follow-up workflows in my own clinic shaped how I built Intelladent.
 
-I build backends in TypeScript, NestJS, and PostgreSQL. At Taqdum I owned four client backends. I’m also a licensed dentist, and the appointment and follow-up workflows in my own clinic shaped how I built Intelladent.
+## Featured open source
 
-## Open-source project
+### <img src="./assets/profile/loadwise.png" width="25" height="25" alt=""> <a href="https://github.com/IbrahimHafez1/loadwise">Loadwise</a>
 
-**[Loadwise](https://github.com/IbrahimHafez1/loadwise)** · Static analysis for JavaScript and TypeScript
+Static analysis for JavaScript and TypeScript. I maintain a CLI that catches issues like N+1 queries and dropped promises in application code.
 
-I maintain a CLI that catches issues such as N+1 queries and dropped promises in application code. [Try it from npm](https://www.npmjs.com/package/loadwise) or [read the Playwright case study](https://dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e).
+[Repository](https://github.com/IbrahimHafez1/loadwise) · [npm package](https://www.npmjs.com/package/loadwise) · [Playwright case study](https://dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e)
 
 ## Selected work
 
-**Auto Drop · Sign-in from ~6 seconds to under 1 second**
+### <img src="./assets/profile/autodrop.png" width="25" height="25" alt=""> <a href="https://ibrahimhafez.pages.dev/case-studies/auto-drop-sign-in/">Auto Drop · ~6s → under 1s sign-in</a>
 
-I traced the delay to bcrypt password verification. After a successful sign-in, the backend migrated the stored hash so returning users kept their passwords and subsequent sign-ins were faster. [Read the case study →](https://ibrahimhafez.pages.dev/case-studies/auto-drop-sign-in/)
+I traced the delay to bcrypt verification and migrated stored hashes on successful sign-in. Returning users kept their passwords and subsequent sign-ins were faster.
 
-**Intelladent · Managing access across clinics**
+### <img src="./assets/profile/intelladent.png" width="25" height="25" alt=""> <a href="https://ibrahimhafez.pages.dev/#intelladent">Intelladent · Multi-tenant clinic software</a>
 
-I built a multi-tenant dental platform with role-based permissions. Background jobs handle reminders and treatment follow-ups, and the waitlist can fill an appointment when a slot opens. [Explore Intelladent →](https://ibrahimhafez.pages.dev/#intelladent)
+I built role-based clinic access, queued reminders and treatment follow-ups, and a waitlist that can fill newly available appointments.
 
-**MasrMart · Protecting seller payouts**
+### <img src="./assets/profile/masrmart.png" width="25" height="25" alt=""> <a href="https://ibrahimhafez.pages.dev/#masrmart">MasrMart · Seller payouts</a>
 
-Order-time price snapshots preserve the amount a buyer agreed to pay. PostgreSQL advisory locks coordinate concurrent ledger updates. [Explore MasrMart →](https://ibrahimhafez.pages.dev/#masrmart)
+Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL advisory locks coordinate concurrent ledger updates.
 
 <details>
 <summary>More backend projects</summary>
@@ -52,7 +55,7 @@ Order-time price snapshots preserve the amount a buyer agreed to pay. PostgreSQL
 
 ## Merged open-source contributions
 
-I’ve contributed 15 merged fixes across five repositories. Three examples show how ordinary backend operations can lose data.
+Three selected fixes show how ordinary backend operations can lose data.
 
 - **NestJS** could disconnect its Kafka producer while replies were still being serialized or sent. I made shutdown drain those replies and added a regression test against a real broker. [Review the fix · #18535](https://github.com/nestjs/nest/pull/18535)
 - **Mongoose** could lose pending writes when MongoDB retried a transaction after a transient commit error. I restored document state so the retry sends the inserts and updates again. [Review the fix · #16640](https://github.com/Automattic/mongoose/pull/16640)
@@ -84,7 +87,18 @@ I’ve contributed 15 merged fixes across five repositories. Three examples show
 
 </details>
 
-## Tools I work with
+## Core stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-316C37?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-B21A42?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-A93125?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-176CA6?style=flat-square&logo=docker&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2A7254?style=flat-square&logo=playwright&logoColor=white)
+
+<details>
+<summary>More tools I work with</summary>
 
 **Backend**
 
@@ -125,3 +139,5 @@ I’ve contributed 15 merged fixes across five repositories. Three examples show
 ![Playwright](https://img.shields.io/badge/Playwright-2A7254?style=flat-square&logo=playwright&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-AD3E28?style=flat-square&logo=prometheus&logoColor=white)
 ![Sentry](https://img.shields.io/badge/Sentry-463A58?style=flat-square&logo=sentry&logoColor=white)
+
+</details>
