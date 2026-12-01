@@ -44,12 +44,12 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 <details>
 <summary>More backend projects</summary>
 
-- **Simbel AI** — Used a unique index to prevent duplicate campaign starts and BullMQ workers to resume interrupted campaigns. [Engineering notes](https://ibrahimhafez.pages.dev/#simbel)
-- **Pupilera Admissions** — Indexed normalized Arabic and English school names for typo-tolerant search in PostgreSQL. [Engineering notes](https://ibrahimhafez.pages.dev/#pupilera)
-- **The Cooking School** — Used a row lock to prevent two concurrent checkouts from booking the same remaining place. [Engineering notes](https://ibrahimhafez.pages.dev/#cooking)
-- **Taqdum POS** — Built inventory, VAT, refunds, and receipt workflows for a multi-tenant point-of-sale backend.
-- **EndahQR** — Built a QR-to-WhatsApp vehicle messaging backend with verified webhooks, duplicate-event handling, and durable queues.
-- **Nugttah** — Designed MongoDB schemas and modernized legacy Node.js APIs for a Saudi platform. [Product](https://nugttah.com)
+- <img src="./assets/profile/simbel.svg" width="18" height="18" align="absmiddle" alt=""> **Simbel AI** — Used a unique index to prevent duplicate campaign starts and BullMQ workers to resume interrupted campaigns. [Engineering notes](https://ibrahimhafez.pages.dev/#simbel)
+- <img src="./assets/profile/pupilera.svg" width="18" height="18" align="absmiddle" alt=""> **Pupilera Admissions** — Indexed normalized Arabic and English school names for typo-tolerant search in PostgreSQL. [Engineering notes](https://ibrahimhafez.pages.dev/#pupilera)
+- <img src="./assets/profile/cooking-school.svg" width="18" height="18" align="absmiddle" alt=""> **The Cooking School** — Used a row lock to prevent two concurrent checkouts from booking the same remaining place. [Engineering notes](https://ibrahimhafez.pages.dev/#cooking)
+- <img src="./assets/profile/taqdum-pos.svg" width="18" height="18" align="absmiddle" alt=""> **Taqdum POS** — Built inventory, VAT, refunds, and receipt workflows for a multi-tenant point-of-sale backend.
+- <img src="./assets/profile/endahqr.svg" width="18" height="18" align="absmiddle" alt=""> **EndahQR** — Built a QR-to-WhatsApp vehicle messaging backend with verified webhooks, duplicate-event handling, and durable queues.
+- <img src="./assets/profile/nugttah.svg" width="18" height="18" align="absmiddle" alt=""> **Nugttah** — Designed MongoDB schemas and modernized legacy Node.js APIs for a Saudi platform. [Product](https://nugttah.com)
 
 </details>
 
