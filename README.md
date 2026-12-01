@@ -88,24 +88,24 @@ I’ve contributed 15 merged fixes across five repositories. Three examples show
 
 **Backend**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-=flat-square&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-316C37?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-B21A42?style=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-41444B?style=flat-square&logo=express&logoColor=white)
 
 **Data and queues**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-=flat-square&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-=flat-square&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-=flat-square&logo=mongodb&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-=flat-square&logo=typeorm&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-=flat-square&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-=flat-square&logo=redis&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-534733?style=flat-square&logo=mariadb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-17684D?style=flat-square&logo=mongodb&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-A63328?style=flat-square&logo=typeorm&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-394E71?style=flat-square&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-A93125?style=flat-square&logo=redis&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-743C65?style=flat-square)
 
 **Delivery and testing**
 
-![Docker](https://img.shields.io/badge/Docker-=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-=flat-square&logo=githubactions&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-=flat-square&logo=jest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-=flat-square&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-176CA6?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-32598C?style=flat-square&logo=githubactions&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-90405E?style=flat-square&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2A7254?style=flat-square&logo=playwright&logoColor=white)
