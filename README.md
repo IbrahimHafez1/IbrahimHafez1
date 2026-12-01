@@ -3,28 +3,28 @@
 
 I build backends in TypeScript, NestJS, and PostgreSQL. At Taqdum I owned four client backends. I’m also a licensed dentist, and the appointment and follow-up workflows in my own clinic shaped how I built Intelladent.
 
-[Explore my portfolio](https://ibrahimhafez.pages.dev/) · [Download my CV](https://ibrahimhafez.pages.dev/assets/Ibrahim-Hafez-CV.pdf) · [LinkedIn](https://linkedin.com/in/ibrahim-hafez-923307254) · [Email](mailto:ibrahimhafez24@gmail.com) · [WhatsApp](https://wa.me/201011094565)
+[Explore my portfolio](https://ibrahimhafez1.github.io/) · [Download my CV](https://ibrahimhafez1.github.io/assets/Ibrahim-Hafez-CV.pdf) · [LinkedIn](https://linkedin.com/in/ibrahim-hafez-923307254) · [Email](mailto:ibrahimhafez24@gmail.com) · [WhatsApp](https://wa.me/201011094565)
 
 ## Selected work
 
 **Auto Drop · Sign-in from ~6 seconds to under 1 second**
 
-I traced the delay to bcrypt password verification. After a successful sign-in, the backend migrated the stored hash so returning users kept their passwords and subsequent sign-ins were faster. [Read the case study →](https://ibrahimhafez.pages.dev/case-studies/auto-drop-sign-in/)
+I traced the delay to bcrypt password verification. After a successful sign-in, the backend migrated the stored hash so returning users kept their passwords and subsequent sign-ins were faster. [Read the case study →](https://ibrahimhafez1.github.io/case-studies/auto-drop-sign-in/)
 
 **Intelladent · Managing access across clinics**
 
-I built a multi-tenant dental platform with role-based permissions. Background jobs handle reminders and treatment follow-ups, and the waitlist can fill an appointment when a slot opens. [Explore Intelladent →](https://ibrahimhafez.pages.dev/#intelladent)
+I built a multi-tenant dental platform with role-based permissions. Background jobs handle reminders and treatment follow-ups, and the waitlist can fill an appointment when a slot opens. [Explore Intelladent →](https://ibrahimhafez1.github.io/#intelladent)
 
 **MasrMart · Protecting seller payouts**
 
-Order-time price snapshots preserve the amount a buyer agreed to pay. PostgreSQL advisory locks coordinate concurrent ledger updates. [Explore MasrMart →](https://ibrahimhafez.pages.dev/#masrmart)
+Order-time price snapshots preserve the amount a buyer agreed to pay. PostgreSQL advisory locks coordinate concurrent ledger updates. [Explore MasrMart →](https://ibrahimhafez1.github.io/#masrmart)
 
 <details>
 <summary>More backend projects</summary>
 
-- **Simbel AI** — Used a unique index to prevent duplicate campaign starts and BullMQ workers to resume interrupted campaigns. [Engineering notes](https://ibrahimhafez.pages.dev/#simbel)
-- **Pupilera Admissions** — Indexed normalized Arabic and English school names for typo-tolerant search in PostgreSQL. [Engineering notes](https://ibrahimhafez.pages.dev/#pupilera)
-- **The Cooking School** — Used a row lock to prevent two concurrent checkouts from booking the same remaining place. [Engineering notes](https://ibrahimhafez.pages.dev/#cooking)
+- **Simbel AI** — Used a unique index to prevent duplicate campaign starts and BullMQ workers to resume interrupted campaigns. [Engineering notes](https://ibrahimhafez1.github.io/#simbel)
+- **Pupilera Admissions** — Indexed normalized Arabic and English school names for typo-tolerant search in PostgreSQL. [Engineering notes](https://ibrahimhafez1.github.io/#pupilera)
+- **The Cooking School** — Used a row lock to prevent two concurrent checkouts from booking the same remaining place. [Engineering notes](https://ibrahimhafez1.github.io/#cooking)
 - **Taqdum POS** — Built inventory, VAT, refunds, and receipt workflows for a multi-tenant point-of-sale backend.
 - **EndahQR** — Built a QR-to-WhatsApp vehicle messaging backend with verified webhooks, duplicate-event handling, and durable queues.
 - **Nugttah** — Designed MongoDB schemas and modernized legacy Node.js APIs for a Saudi platform. [Product](https://nugttah.com)
