@@ -25,11 +25,11 @@ I build **TypeScript backends for multi-tenant SaaS**, with a focus on data inte
 
 Static analysis for JavaScript and TypeScript. I maintain a CLI that catches issues like N+1 queries and dropped promises in application code.
 
+[Repository](https://github.com/IbrahimHafez1/loadwise) · [npm package](https://www.npmjs.com/package/loadwise) · [Playwright case study](https://dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e)
+
 ![Loadwise finds repeated array lookups, previews a Set-based fix, applies it, and rescans the project](https://raw.githubusercontent.com/IbrahimHafez1/loadwise/main/docs/assets/cli-workflow.gif)
 
 *Loadwise in action: find an issue, preview the fix, apply it, and rescan.*
-
-[Repository](https://github.com/IbrahimHafez1/loadwise) · [npm package](https://www.npmjs.com/package/loadwise) · [Playwright case study](https://dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e)
 
 ## Selected work
 
@@ -39,11 +39,11 @@ I traced the delay to bcrypt verification and migrated stored hashes on successf
 
 ### <img src="./assets/profile/intelladent.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://ibrahimhafez.pages.dev/#intelladent">Intelladent · Multi-tenant clinic software</a>
 
-I built role-based clinic access, queued reminders and treatment follow-ups, and a waitlist that can fill newly available appointments.
+I built role-based clinic access, queued reminders and treatment follow-ups, and a waitlist that can fill newly available appointments. [Case study: clinic permissions](./case-studies/intelladent-clinic-access.md)
 
 ### <img src="./assets/profile/masrmart.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://ibrahimhafez.pages.dev/#masrmart">MasrMart · Seller payouts</a>
 
-Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL advisory locks coordinate concurrent ledger updates.
+Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL advisory locks coordinate concurrent ledger updates. [Case study: checkout prices and payouts](./case-studies/masrmart-prices-and-payouts.md)
 
 <details>
 <summary>More backend projects</summary>
@@ -59,11 +59,9 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 
 ## Merged open-source contributions
 
-Three selected fixes show how ordinary backend operations can lose data.
-
-- **NestJS** could disconnect its Kafka producer while replies were still being serialized or sent. I made shutdown drain those replies and added a regression test against a real broker. [Review the fix · #18535](https://github.com/nestjs/nest/pull/18535)
-- **Mongoose** could lose pending writes when MongoDB retried a transaction after a transient commit error. I restored document state so the retry sends the inserts and updates again. [Review the fix · #16640](https://github.com/Automattic/mongoose/pull/16640)
-- **TypeORM** could delete many-to-many links during a batch save when the relation hadn’t been loaded. I fixed the regression and added a test for that case. [Review the fix · #12711](https://github.com/typeorm/typeorm/pull/12711)
+- **NestJS: Preserved Kafka replies during shutdown.** The server drains pending replies before disconnecting the producer. [#18535](https://github.com/nestjs/nest/pull/18535)
+- **Mongoose: Prevented lost writes on transaction retry.** Restored document state so a retry reissues pending inserts and updates. [#16640](https://github.com/Automattic/mongoose/pull/16640)
+- **TypeORM: Preserved many-to-many links in batch saves.** An unloaded relation no longer removes existing junction rows in this case. [#12711](https://github.com/typeorm/typeorm/pull/12711)
 
 <details>
 <summary>Twelve more merged fixes</summary>
