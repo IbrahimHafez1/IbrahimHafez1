@@ -64,7 +64,13 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 - **TypeORM: Preserved many-to-many links in batch saves.** An unloaded relation no longer removes existing junction rows in this case. [#12711](https://github.com/typeorm/typeorm/pull/12711)
 
 <details>
-<summary>Twelve more merged fixes</summary>
+<summary>Eighteen more merged fixes</summary>
+
+**Logto**
+
+- [Cap breached-password lookups at five seconds and avoid retrying a stalled password reset](https://github.com/logto-io/logto/pull/10174)
+- [Keep legacy PBKDF2 password verification off the main thread](https://github.com/logto-io/logto/pull/10175)
+- [Close static-file handles when the tunnel encounters a read error](https://github.com/logto-io/logto/pull/10173)
 
 **NestJS Schedule and node-mssql**
 
@@ -73,6 +79,7 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 
 **Mongoose**
 
+- [Handle pending async validators when a later validator fails synchronously](https://github.com/Automattic/mongoose/pull/16809)
 - [Finish cursor cleanup when initialization fails or middleware skips it](https://github.com/Automattic/mongoose/pull/16612)
 - [Preserve pending writes after ordered batch errors](https://github.com/Automattic/mongoose/pull/16533)
 - [Wait for driver cleanup when destroying a cursor](https://github.com/Automattic/mongoose/pull/16562)
@@ -80,6 +87,8 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 
 **TypeORM**
 
+- [Preserve custom Oracle output binds on UPDATE RETURNING](https://github.com/typeorm/typeorm/pull/13080)
+- [Avoid duplicating partially selected relation columns for each eager child](https://github.com/typeorm/typeorm/pull/13007)
 - [Release the query runner after failed cache removals](https://github.com/typeorm/typeorm/pull/12938)
 - [Release SQL Server locks after subscriber errors](https://github.com/typeorm/typeorm/pull/12939)
 - [Prevent composite-key grouping collisions](https://github.com/typeorm/typeorm/pull/12905)
