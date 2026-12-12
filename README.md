@@ -21,13 +21,15 @@ I build **TypeScript backends for multi-tenant SaaS**, with a focus on data inte
 
 ## Featured open source
 
-### <img src="./assets/profile/loadwise.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://github.com/IbrahimHafez1/loadwise">Loadwise</a>
+### <img src="./assets/profile/loadwise.png" width="25" height="25" align="absmiddle" alt=""> <a href="https://github.com/loadwise-dev/loadwise">Loadwise</a>
 
-Static analysis for JavaScript and TypeScript. I maintain a CLI that catches issues like N+1 queries and dropped promises in application code.
+Static analysis for JavaScript and TypeScript. I built and maintain its 488 rules, which catch issues like N+1 queries, dropped promises and unsafe transactions. It runs as a CLI, editor language server, MCP server and GitHub Action.
 
-[Repository](https://github.com/IbrahimHafez1/loadwise) · [npm package](https://www.npmjs.com/package/loadwise) · [Playwright case study](https://dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e)
+Its findings led to merged fixes in [Playwright](https://github.com/microsoft/playwright/pull/44451) and Outline ([batched lookups](https://github.com/outline/outline/pull/14903), [non-blocking OAuth hashing](https://github.com/outline/outline/pull/14901)).
 
-![Loadwise finds repeated array lookups, previews a Set-based fix, applies it, and rescans the project](https://raw.githubusercontent.com/IbrahimHafez1/loadwise/main/docs/assets/cli-workflow.gif)
+[Repository](https://github.com/loadwise-dev/loadwise) · [Documentation](https://loadwise.mintlify.app/) · [npm package](https://www.npmjs.com/package/loadwise) · [Playwright case study](https://dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e)
+
+![Loadwise finds repeated array lookups, previews a Set-based fix, applies it, and rescans the project](https://raw.githubusercontent.com/loadwise-dev/loadwise/main/docs/assets/cli-workflow.gif)
 
 *Loadwise in action: find an issue, preview the fix, apply it, and rescan.*
 
@@ -64,7 +66,11 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 - **TypeORM: Preserved many-to-many links in batch saves.** An unloaded relation no longer removes existing junction rows in this case. [#12711](https://github.com/typeorm/typeorm/pull/12711)
 
 <details>
-<summary>Eighteen more merged fixes</summary>
+<summary>Nineteen more merged fixes</summary>
+
+**TaskDesk**
+
+- [Keep scheduled jobs and their saved state when tasks are merged](https://github.com/taskdeskdev/taskdesk/pull/1663)
 
 **Logto**
 
