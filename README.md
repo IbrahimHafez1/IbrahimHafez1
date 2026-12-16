@@ -66,7 +66,23 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 - **TypeORM: Preserved many-to-many links in batch saves.** An unloaded relation no longer removes existing junction rows in this case. [#12711](https://github.com/typeorm/typeorm/pull/12711)
 
 <details>
-<summary>Nineteen more merged fixes</summary>
+<summary>Twenty-five more merged fixes</summary>
+
+**Prettier**
+
+- [Preserve escaped spaces and non-breaking spaces in CSS attribute selectors](https://github.com/prettier/prettier/pull/20748)
+
+**Umami**
+
+- [Require separate events for consecutive funnel steps](https://github.com/umami-software/umami/pull/4893)
+
+**Hoppscotch**
+
+- [Propagate query errors when loading a collection parent tree](https://github.com/hoppscotch/hoppscotch/pull/6818)
+
+**OpenStatus**
+
+- [Wait for Slack incident cards to finish posting](https://github.com/openstatusHQ/openstatus/pull/3215)
 
 **TaskDesk**
 
@@ -85,6 +101,8 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 
 **Mongoose**
 
+- [Apply defaults to sibling fields when an upsert filters by a dotted path](https://github.com/Automattic/mongoose/pull/16835)
+- [Include model lookup failures in bulk write results](https://github.com/Automattic/mongoose/pull/16807)
 - [Handle pending async validators when a later validator fails synchronously](https://github.com/Automattic/mongoose/pull/16809)
 - [Finish cursor cleanup when initialization fails or middleware skips it](https://github.com/Automattic/mongoose/pull/16612)
 - [Preserve pending writes after ordered batch errors](https://github.com/Automattic/mongoose/pull/16533)
