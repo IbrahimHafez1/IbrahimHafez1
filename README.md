@@ -66,7 +66,7 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 - **TypeORM: Preserved many-to-many links in batch saves.** An unloaded relation no longer removes existing junction rows in this case. [#12711](https://github.com/typeorm/typeorm/pull/12711)
 
 <details>
-<summary>Twenty-five more merged fixes</summary>
+<summary>Twenty-seven more merged fixes</summary>
 
 **Prettier**
 
@@ -84,6 +84,10 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 
 - [Wait for Slack incident cards to finish posting](https://github.com/openstatusHQ/openstatus/pull/3215)
 
+**fast-csv**
+
+- [Preserve custom CSV escapes next to quotes and when quoting is disabled](https://github.com/C2FO/fast-csv/pull/1343)
+
 **TaskDesk**
 
 - [Keep scheduled jobs and their saved state when tasks are merged](https://github.com/taskdeskdev/taskdesk/pull/1663)
@@ -98,6 +102,7 @@ Order-time price snapshots preserve what buyers agreed to pay. PostgreSQL adviso
 
 - [Wait for active cron callbacks configured to finish during shutdown](https://github.com/nestjs/schedule/pull/2400)
 - [Let prepared statements and transactions finish while the SQL Server pool closes](https://github.com/tediousjs/node-mssql/pull/1959)
+- [Keep named output parameters in array-row and streamed SQL Server results](https://github.com/tediousjs/node-mssql/pull/1999)
 
 **Mongoose**
 
